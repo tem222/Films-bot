@@ -1,0 +1,41 @@
+[
+    {
+        "name": "Harry Potter and the Philosopher's Stone",
+        "description": "Перший фільм про Гаррі Поттера, у якому він дізнається, що є чарівником, і потрапляє до Гоґвортсу.",
+        "rating": 7.1,
+        "genre": "Fantasy",
+        "actors": [
+            "Daniel Radcliffe",
+            "Rupert Grint",
+            "Emma Watson",
+            "Alan Rickman"
+        ],
+        "poster": "photo_2026-03-15_10-22-28.jpg"
+    },
+    {
+        "name": "Garfield: The Movie",
+        "description": "Комедійний фільм про ледачого і харизматичного кота Гарфілда та його кумедні пригоди.",
+        "rating": 3.52,
+        "genre": "Comedy",
+        "actors": [
+            "Breckin Meyer",
+            "Jennifer Love Hewitt",
+            "Stephen Tobolowsky",
+            "Bill Murray"
+        ],
+        "poster": "photo_2026-03-15_10-22-26.jpg"
+    },
+    {
+        "name": "Володар перснів",
+        "description": "Фентезійний фільм про небезпечну подорож Фродо, який має знищити перстень всевладдя.",
+        "rating": 8.8,
+        "genre": "Fantasy",
+        "actors": [
+            "Elijah Wood",
+            "Ian McKellen",
+            "Viggo Mortensen",
+            "Orlando Bloom"
+        ],
+        "poster": ""
+    }
+]
